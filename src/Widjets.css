@@ -1,0 +1,90 @@
+.frst-box {
+    background-color: #616161;
+    border: 1px solid rgb(183, 183, 250);
+}
+
+.second-box {
+    background-color: #363C43;
+
+}
+
+hr {
+    background: linear-gradient(180deg,
+            rgba(40, 40, 40, 0.1) 0%,
+            rgba(248, 248, 248, 0.1) 100%),
+        linear-gradient(0deg, rgba(255, 255, 255, 0.05),
+            rgba(255, 255, 255, 0.05));
+    backdrop-filter: blur(9.837319374084473px);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.33);
+    width: 500 !important;
+    height: 4;
+    top: 433px;
+    left: 976px;
+    border-radius: 2.46px;
+    opacity: 1;
+
+}
+
+#gallery{ 
+    top: 21rem !important;
+    left:10rem;
+}
+
+.second-box button {
+    background-color: rgb(71, 71, 71);
+    color: white;
+    border-radius: 20px;
+    width: 155px;
+}
+
+.quesMark{
+    margin:10px;
+    border-radius: 14px;
+    top:10px;
+}
+
+
+.second-box .arrow-btn {
+  background-color: #494949; /* dark gray circle */
+  border: none;
+  border-radius: 14px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  color: #e9e7e7; /* light gray icon */
+  transition: all 0.2s ease;
+  cursor: pointer;
+  top: 21rem;
+  left:80rem;
+  
+}
+.second-box .arrow-btn1 {
+  background-color: #494949; /* dark gray circle */
+  border: none;
+  border-radius: 14px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  color: #e9e7e7; /* light gray icon */
+  transition: all 0.2s ease;
+  cursor: pointer;
+  top: 21rem;
+  left:78rem;
+  
+}
+
+.arrow-btn:hover {
+  background-color: #3a3a3a;
+  color: #fff; /* make icon brighter on hover */
+}
+
+.arrow-btn:active {
+  transform: scale(0.9);
+}
+
